@@ -1,0 +1,132 @@
+/* =============================================================
+   Registro — page.css
+   Estilos para la página de registro de usuario.
+   Reutilizamos las mismas variables CSS que el login para
+   mantener consistencia visual en toda la app.
+   ============================================================= */
+
+.registro-page {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.registro-header {
+  text-align: center;
+  margin-bottom: var(--space-2xl);
+}
+
+.registro-title {
+  margin-bottom: var(--space-xs);
+}
+
+.registro-subtitle {
+  color: var(--color-text-light);
+  font-size: var(--font-size-base);
+}
+
+/* Tarjeta del formulario */
+.registro-card {
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-2xl);
+}
+
+/* Formulario */
+.registro-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Input con error — borde rojo para indicar el problema */
+.form-input-error {
+  border-color: var(--color-error) !important;
+}
+
+.form-input-error:focus {
+  box-shadow: 0 0 0 3px rgba(214, 48, 49, 0.15) !important;
+}
+
+/* Mensaje de error inline debajo de cada campo */
+.field-error {
+  font-size: 0.78rem;
+  color: var(--color-error);
+  margin-top: 2px;
+}
+
+/* Botón de registro */
+.registro-button {
+  width: 100%;
+  padding: var(--space-sm) var(--space-lg);
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  transition: background-color var(--transition-fast);
+  margin-top: var(--space-sm);
+}
+
+.registro-button:hover:not(:disabled) {
+  background-color: var(--color-primary-dark);
+}
+
+.registro-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Mensajes de éxito y error (globales del formulario) */
+.registro-message {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  text-align: center;
+}
+
+.registro-message.success {
+  background-color: rgba(0, 184, 148, 0.1);
+  color: var(--color-success);
+  border: 1px solid rgba(0, 184, 148, 0.3);
+}
+
+.registro-message.error {
+  background-color: rgba(214, 48, 49, 0.1);
+  color: var(--color-error);
+  border: 1px solid rgba(214, 48, 49, 0.3);
+}
+
+/* Link dentro del mensaje de éxito */
+.registro-success-link {
+  margin-top: var(--space-xs);
+}
+
+.registro-success-link a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.registro-success-link a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* Link al login en la parte inferior */
+.registro-login-link {
+  text-align: center;
+  margin-top: var(--space-lg);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+}
+
+.registro-login-link a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.registro-login-link a:hover {
+  text-decoration: underline;
+}

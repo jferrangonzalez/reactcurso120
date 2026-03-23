@@ -1,0 +1,68 @@
+/* =============================================================
+   page.css — Estilos de la página principal (Catálogo)
+   ============================================================= */
+
+/* Título de la página */
+.catalog-header {
+  margin-bottom: var(--space-lg);
+}
+
+.catalog-title {
+  margin-bottom: var(--space-xs);
+}
+
+.catalog-subtitle {
+  color: var(--color-text-light);
+  font-size: var(--font-size-lg);
+  font-weight: 400;
+}
+
+/* Grid de tarjetas de libros */
+.books-grid {
+  display: grid;
+  gap: var(--space-lg);
+  /* En desktop: 3 columnas */
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Tablet: 2 columnas */
+@media (max-width: 1024px) {
+  .books-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Móvil: 1 columna */
+@media (max-width: 640px) {
+  .books-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mensaje cuando no hay resultados */
+.no-results {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-lg);
+  color: var(--color-text-light);
+}
+
+.no-results-icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+.no-results-text {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-sm);
+}
+
+.no-results-hint {
+  font-size: var(--font-size-sm);
+}
+
+/* Contador de resultados */
+.results-count {
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-md);
+}

@@ -1,0 +1,28 @@
+/* =============================================================
+   DifficultyBadge.css — Insignia de dificultad con color
+   ============================================================= */
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Cada nivel de dificultad tiene su propio color */
+.badge-facil {
+  background-color: rgba(0, 184, 148, 0.15);
+  color: var(--color-facil);
+}
+
+.badge-medio {
+  background-color: rgba(253, 203, 110, 0.25);
+  color: #e09800;
+}
+
+.badge-avanzado {
+  background-color: rgba(225, 112, 85, 0.15);
+  color: var(--color-avanzado);
+}

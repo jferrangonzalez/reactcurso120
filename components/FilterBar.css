@@ -1,0 +1,66 @@
+/* =============================================================
+   FilterBar.css — Botones de filtro por dificultad y género
+   ============================================================= */
+
+.filter-bar {
+  margin-bottom: var(--space-lg);
+}
+
+.filter-bar-section {
+  margin-bottom: var(--space-md);
+}
+
+.filter-bar-label {
+  display: block;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-sm);
+}
+
+.filter-bar-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.filter-button {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  border: 2px solid var(--color-border);
+  background-color: var(--color-bg-card);
+  color: var(--color-text);
+  transition: all var(--transition-fast);
+}
+
+.filter-button:hover {
+  border-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+/* Botón activo (el filtro seleccionado) */
+.filter-button.active {
+  background-color: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+}
+
+/* Colores específicos para dificultad */
+.filter-button-facil.active {
+  background-color: var(--color-facil);
+  border-color: var(--color-facil);
+}
+
+.filter-button-medio.active {
+  background-color: #e09800;
+  border-color: #e09800;
+}
+
+.filter-button-avanzado.active {
+  background-color: var(--color-avanzado);
+  border-color: var(--color-avanzado);
+}

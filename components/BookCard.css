@@ -1,0 +1,72 @@
+/* =============================================================
+   BookCard.css — Tarjeta de libro para el grid
+   ============================================================= */
+
+.book-card {
+  background-color: var(--color-bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+
+  /* Transición suave al pasar el ratón */
+  transition: transform var(--transition-normal),
+              box-shadow var(--transition-normal);
+  cursor: pointer;
+}
+
+/* Efecto hover — la tarjeta "sube" ligeramente */
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Título del libro */
+.book-card-title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.3;
+  /* Limitamos a 2 líneas */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Autor */
+.book-card-author {
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+}
+
+/* Fila inferior: badge + géneros */
+.book-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+/* Tags de género */
+.book-card-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.book-card-genre-tag {
+  background-color: var(--color-primary-light);
+  color: white;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
